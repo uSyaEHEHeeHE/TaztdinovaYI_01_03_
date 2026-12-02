@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flat bank</string>
+    <string name="title_registration">Регистрация</string>
+    <string name="prompt_credentials">Введите ваш логин и пароль</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_sign_in">ВОЙТИ</string>
+    <string name="msg_empty_credentials">Введите логин и пароль</string>
+
+    <string name="btn_back_main">на главное меню</string>
+    <string name="title_area_calc">Расчет площади</string>
+    <string name="type_1">1. 1-о комнатная квартира</string>
+    <string name="type_2">2. 2-х комнатная квартира</string>
+    <string name="type_3">3. 3-х комнатная квартира</string>
+    <string name="type_4">4. Студия</string>
+    <string name="hint_meters">введите количество метров</string>
+    <string name="msg_invalid_meters">Введите количество метров</string>
+    <string name="btn_calculate">РАССЧИТАТЬ</string>
+    <string name="label_result">результат</string>
+
+    <string name="title_result">Результат расчета</string>
+    <string name="label_meters">количество метров</string>
+    <string name="btn_to_registration">РЕГИСТРАЦИЯ</string>
+    <string name="format_meters">Количество метров: %1$s</string>
+    <string name="format_cost">Результат: %1$.2f тыс. руб.</string>
+
+    <string-array name="apartment_types">
+        <item>1. 1-о комнатная квартира</item>
+        <item>2. 2-х комнатная квартира</item>
+        <item>3. 3-х комнатная квартира</item>
+        <item>4. Студия</item>
+    </string-array>
+</resources>

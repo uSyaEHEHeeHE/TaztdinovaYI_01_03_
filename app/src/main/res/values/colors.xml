@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="cyan_bg">#FF59E1FF</color>
+    <color name="pink_title">#FFF461DD</color>
+    <color name="btn_blue">#FF1750E0</color>
+    <color name="arrow_blue">#FF173BF8</color>
+    <color name="key_purple">#FFCFA0DA</color>
+    <color name="key_highlight">#FFE9D4EE</color>
+    <color name="input_hint">#FF555555</color>
+    <color name="selected_row">#FFEBF9FF</color>
+</resources>
