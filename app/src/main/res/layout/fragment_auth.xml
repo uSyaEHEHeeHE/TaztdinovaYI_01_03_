@@ -18,7 +18,7 @@
             android:layout_height="42dp"
             android:layout_marginStart="50dp"
             android:contentDescription="@string/title_registration"
-            android:src="@drawable/ic_purple_key" />
+            android:src="@drawable/pin" />
 
         <TextView
             android:layout_width="wrap_content"
